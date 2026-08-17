@@ -1,0 +1,101 @@
+application_id,risk_probability,risk_band,recommended_action,reason_codes,human_review_required
+APP-42-002292,0.150359,LOW,Continue standard controls and routine monitoring.,CROSS_BORDER_CONCENTRATION|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-005318,0.853792,CRITICAL,Pause automated processing; escalate for enhanced due diligence.,ELEVATED_DTI|HIGH_TRANSACTION_VELOCITY|CROSS_BORDER_CONCENTRATION|PRIOR_COMPLIANCE_ALERTS,True
+APP-42-003423,0.074131,LOW,Continue standard controls and routine monitoring.,ADVERSE_MEDIA,False
+APP-42-003947,0.05755,LOW,Continue standard controls and routine monitoring.,PRIOR_COMPLIANCE_ALERTS,False
+APP-42-000007,0.114625,LOW,Continue standard controls and routine monitoring.,HIGH_TRANSACTION_VELOCITY,False
+APP-42-004732,0.941681,CRITICAL,Pause automated processing; escalate for enhanced due diligence.,ELEVATED_DTI|HIGH_CREDIT_UTILIZATION|PRIOR_COMPLIANCE_ALERTS,True
+APP-42-000157,0.236741,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI|ADVERSE_MEDIA,False
+APP-42-004705,0.519388,MEDIUM,Request supporting evidence and apply enhanced monitoring.,PEP_INDICATOR|ELEVATED_DTI,False
+APP-42-005557,0.831358,CRITICAL,Pause automated processing; escalate for enhanced due diligence.,HIGH_CREDIT_UTILIZATION|HIGH_TRANSACTION_VELOCITY|CROSS_BORDER_CONCENTRATION,True
+APP-42-002438,0.022295,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-004916,0.589198,MEDIUM,Request supporting evidence and apply enhanced monitoring.,ELEVATED_DTI|HIGH_CREDIT_UTILIZATION,False
+APP-42-005226,0.020389,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-005581,0.049484,LOW,Continue standard controls and routine monitoring.,CROSS_BORDER_CONCENTRATION,False
+APP-42-002749,0.528068,MEDIUM,Request supporting evidence and apply enhanced monitoring.,PRIOR_COMPLIANCE_ALERTS|POTENTIAL_SCREENING_MATCH,False
+APP-42-004907,0.162019,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-001370,0.968348,CRITICAL,Pause automated processing; escalate for enhanced due diligence.,ELEVATED_DTI|HIGH_CREDIT_UTILIZATION|HIGH_TRANSACTION_VELOCITY,True
+APP-42-004581,0.020389,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-000174,0.074131,LOW,Continue standard controls and routine monitoring.,ADVERSE_MEDIA,False
+APP-42-004043,0.138826,LOW,Continue standard controls and routine monitoring.,CROSS_BORDER_CONCENTRATION,False
+APP-42-001211,0.048115,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-004703,0.072844,LOW,Continue standard controls and routine monitoring.,HIGH_RISK_GEOGRAPHY,False
+APP-42-005560,0.178636,LOW,Continue standard controls and routine monitoring.,PRIOR_COMPLIANCE_ALERTS|POTENTIAL_SCREENING_MATCH,False
+APP-42-002663,0.040528,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-004273,0.125488,LOW,Continue standard controls and routine monitoring.,PRIOR_COMPLIANCE_ALERTS,False
+APP-42-000273,0.027726,LOW,Continue standard controls and routine monitoring.,PRIOR_COMPLIANCE_ALERTS,False
+APP-42-004906,0.133796,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI,False
+APP-42-005545,0.022295,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-005590,0.095338,LOW,Continue standard controls and routine monitoring.,PRIOR_COMPLIANCE_ALERTS,False
+APP-42-001776,0.953935,CRITICAL,Pause automated processing; escalate for enhanced due diligence.,ELEVATED_DTI|HIGH_CREDIT_UTILIZATION|CROSS_BORDER_CONCENTRATION,True
+APP-42-005749,0.157498,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI,False
+APP-42-004132,0.050326,LOW,Continue standard controls and routine monitoring.,HIGH_TRANSACTION_VELOCITY,False
+APP-42-002222,0.17999,LOW,Continue standard controls and routine monitoring.,CROSS_BORDER_CONCENTRATION,False
+APP-42-003749,0.584749,MEDIUM,Request supporting evidence and apply enhanced monitoring.,PEP_INDICATOR|ELEVATED_DTI|HIGH_TRANSACTION_VELOCITY|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-002519,0.31858,LOW,Continue standard controls and routine monitoring.,PRIOR_COMPLIANCE_ALERTS,False
+APP-42-001144,0.081379,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI,False
+APP-42-003653,0.621965,HIGH,Route to senior compliance analyst for manual review.,ELEVATED_DTI|HIGH_TRANSACTION_VELOCITY|CROSS_BORDER_CONCENTRATION,True
+APP-42-005398,0.516724,MEDIUM,Request supporting evidence and apply enhanced monitoring.,CROSS_BORDER_CONCENTRATION|PRIOR_COMPLIANCE_ALERTS|ADVERSE_MEDIA,False
+APP-42-002953,0.020389,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-000310,0.205702,LOW,Continue standard controls and routine monitoring.,HIGH_CREDIT_UTILIZATION|ADVERSE_MEDIA,False
+APP-42-005656,0.757879,HIGH,Route to senior compliance analyst for manual review.,HIGH_RISK_GEOGRAPHY|ELEVATED_DTI|PRIOR_COMPLIANCE_ALERTS|COMPLEX_OWNERSHIP,True
+APP-42-001783,0.020389,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-001055,0.125289,LOW,Continue standard controls and routine monitoring.,HIGH_CREDIT_UTILIZATION,False
+APP-42-004508,0.654365,HIGH,Route to senior compliance analyst for manual review.,ELEVATED_DTI|PRIOR_COMPLIANCE_ALERTS,True
+APP-42-003126,0.312847,LOW,Continue standard controls and routine monitoring.,HIGH_CREDIT_UTILIZATION,False
+APP-42-001169,0.089282,LOW,Continue standard controls and routine monitoring.,HIGH_RISK_GEOGRAPHY,False
+APP-42-005563,0.34565,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI|HIGH_TRANSACTION_VELOCITY,False
+APP-42-000076,0.148462,LOW,Continue standard controls and routine monitoring.,HIGH_TRANSACTION_VELOCITY,False
+APP-42-002026,0.160633,LOW,Continue standard controls and routine monitoring.,HIGH_RISK_GEOGRAPHY|COMPLEX_OWNERSHIP,False
+APP-42-001386,0.033073,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-005095,0.28018,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI|HIGH_TRANSACTION_VELOCITY|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-004865,0.051935,LOW,Continue standard controls and routine monitoring.,HIGH_TRANSACTION_VELOCITY,False
+APP-42-003110,0.418742,MEDIUM,Request supporting evidence and apply enhanced monitoring.,HIGH_CREDIT_UTILIZATION|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-003073,0.089282,LOW,Continue standard controls and routine monitoring.,HIGH_RISK_GEOGRAPHY,False
+APP-42-003088,0.06859,LOW,Continue standard controls and routine monitoring.,PRIOR_COMPLIANCE_ALERTS,False
+APP-42-003949,0.027726,LOW,Continue standard controls and routine monitoring.,PRIOR_COMPLIANCE_ALERTS,False
+APP-42-000264,0.020389,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-004021,0.072844,LOW,Continue standard controls and routine monitoring.,HIGH_RISK_GEOGRAPHY,False
+APP-42-005023,0.051383,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI,False
+APP-42-005284,0.125426,LOW,Continue standard controls and routine monitoring.,HIGH_RISK_GEOGRAPHY|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-001757,0.104626,LOW,Continue standard controls and routine monitoring.,HIGH_TRANSACTION_VELOCITY,False
+APP-42-004140,0.044741,LOW,Continue standard controls and routine monitoring.,CROSS_BORDER_CONCENTRATION,False
+APP-42-005493,0.163705,LOW,Continue standard controls and routine monitoring.,CROSS_BORDER_CONCENTRATION|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-003647,0.425616,MEDIUM,Request supporting evidence and apply enhanced monitoring.,CROSS_BORDER_CONCENTRATION|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-001141,0.140583,LOW,Continue standard controls and routine monitoring.,COMPLEX_OWNERSHIP,False
+APP-42-005710,0.125488,LOW,Continue standard controls and routine monitoring.,PRIOR_COMPLIANCE_ALERTS,False
+APP-42-000288,0.048106,LOW,Continue standard controls and routine monitoring.,ADVERSE_MEDIA,False
+APP-42-004583,0.153147,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI|HIGH_TRANSACTION_VELOCITY,False
+APP-42-002622,0.14617,LOW,Continue standard controls and routine monitoring.,CROSS_BORDER_CONCENTRATION|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-005072,0.366501,MEDIUM,Request supporting evidence and apply enhanced monitoring.,ELEVATED_DTI,False
+APP-42-001348,0.125488,LOW,Continue standard controls and routine monitoring.,PRIOR_COMPLIANCE_ALERTS,False
+APP-42-005311,0.104294,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-001323,0.682287,HIGH,Route to senior compliance analyst for manual review.,HIGH_RISK_GEOGRAPHY|CROSS_BORDER_CONCENTRATION,True
+APP-42-002380,0.125326,LOW,Continue standard controls and routine monitoring.,HIGH_RISK_GEOGRAPHY|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-005110,0.140583,LOW,Continue standard controls and routine monitoring.,COMPLEX_OWNERSHIP,False
+APP-42-000990,0.040528,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-001916,0.866127,CRITICAL,Pause automated processing; escalate for enhanced due diligence.,ELEVATED_DTI|HIGH_CREDIT_UTILIZATION|PRIOR_COMPLIANCE_ALERTS,True
+APP-42-001994,0.026658,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-001891,0.457223,MEDIUM,Request supporting evidence and apply enhanced monitoring.,HIGH_TRANSACTION_VELOCITY|CROSS_BORDER_CONCENTRATION,False
+APP-42-000889,0.270059,LOW,Continue standard controls and routine monitoring.,HIGH_CREDIT_UTILIZATION|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-000473,0.069486,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-002576,0.498258,MEDIUM,Request supporting evidence and apply enhanced monitoring.,ELEVATED_DTI|HIGH_TRANSACTION_VELOCITY|ADVERSE_MEDIA,False
+APP-42-003442,0.975541,CRITICAL,Pause automated processing; escalate for enhanced due diligence.,HIGH_RISK_GEOGRAPHY|ELEVATED_DTI|HIGH_CREDIT_UTILIZATION,True
+APP-42-000725,0.470788,MEDIUM,Request supporting evidence and apply enhanced monitoring.,ELEVATED_DTI|HIGH_TRANSACTION_VELOCITY,False
+APP-42-000015,0.021062,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-004680,0.02303,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-003273,0.570142,MEDIUM,Request supporting evidence and apply enhanced monitoring.,HIGH_RISK_GEOGRAPHY|ELEVATED_DTI|HIGH_TRANSACTION_VELOCITY,False
+APP-42-001200,0.113125,LOW,Continue standard controls and routine monitoring.,PEP_INDICATOR,False
+APP-42-000739,0.347584,LOW,Continue standard controls and routine monitoring.,HIGH_TRANSACTION_VELOCITY|CROSS_BORDER_CONCENTRATION|PRIOR_COMPLIANCE_ALERTS,False
+APP-42-002502,0.055172,LOW,Continue standard controls and routine monitoring.,HIGH_TRANSACTION_VELOCITY,False
+APP-42-003723,0.291965,LOW,Continue standard controls and routine monitoring.,CROSS_BORDER_CONCENTRATION|ADVERSE_MEDIA,False
+APP-42-000780,0.196679,LOW,Continue standard controls and routine monitoring.,PRIOR_COMPLIANCE_ALERTS,False
+APP-42-000527,0.050485,LOW,Continue standard controls and routine monitoring.,MODEL_PATTERN_ONLY,False
+APP-42-002857,0.680631,HIGH,Route to senior compliance analyst for manual review.,HIGH_RISK_GEOGRAPHY|CROSS_BORDER_CONCENTRATION|ADVERSE_MEDIA,True
+APP-42-001124,0.315552,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI,False
+APP-42-005768,0.177688,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI,False
+APP-42-002470,0.068205,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI,False
+APP-42-001441,0.344957,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI,False
+APP-42-003392,0.272405,LOW,Continue standard controls and routine monitoring.,POTENTIAL_SCREENING_MATCH,False
+APP-42-001198,0.101087,LOW,Continue standard controls and routine monitoring.,ELEVATED_DTI,False
+APP-42-000081,0.091763,LOW,Continue standard controls and routine monitoring.,HIGH_CREDIT_UTILIZATION,False

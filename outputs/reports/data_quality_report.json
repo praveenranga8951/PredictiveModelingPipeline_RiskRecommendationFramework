@@ -1,0 +1,65 @@
+{
+  "generated_at_utc": "2026-08-17T12:33:31.085566+00:00",
+  "status": "PASS",
+  "row_count": 6000,
+  "column_count": 17,
+  "checks_passed": 11,
+  "checks_total": 11,
+  "checks": [
+    {
+      "check": "required_columns",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "non_empty_dataset",
+      "status": "PASS",
+      "detail": "rows=6000"
+    },
+    {
+      "check": "unique_application_id",
+      "status": "PASS",
+      "detail": "duplicates=0"
+    },
+    {
+      "check": "required_field_completeness",
+      "status": "PASS",
+      "detail": "missing=0"
+    },
+    {
+      "check": "age_range",
+      "status": "PASS",
+      "detail": "expected=[18, 100]"
+    },
+    {
+      "check": "annual_income_range",
+      "status": "PASS",
+      "detail": "expected=[0, 10000000]"
+    },
+    {
+      "check": "debt_to_income_range",
+      "status": "PASS",
+      "detail": "expected=[0, 1]"
+    },
+    {
+      "check": "credit_utilization_range",
+      "status": "PASS",
+      "detail": "expected=[0, 1]"
+    },
+    {
+      "check": "cross_border_ratio_range",
+      "status": "PASS",
+      "detail": "expected=[0, 1]"
+    },
+    {
+      "check": "binary_flags",
+      "status": "PASS",
+      "detail": "expected={0, 1}"
+    },
+    {
+      "check": "binary_target",
+      "status": "PASS",
+      "detail": "expected={0, 1}"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local/editor
+.DS_Store
+.idea/
+.vscode/
+.env
+
+# Runtime logs and temporary files
+*.log
+*.tmp
+.ipynb_checkpoints/
+
+# Keep reproducible demo artifacts, but ignore ad-hoc model binaries
+models/*.joblib
+!models/champion_model.joblib

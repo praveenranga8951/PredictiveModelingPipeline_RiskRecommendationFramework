@@ -1,0 +1,76 @@
+{
+  "generated_at_utc": "2026-08-17T12:34:18.107626+00:00",
+  "champion_model": "GBM Gradient Boosting",
+  "selection_metric": "roc_auc",
+  "classification_threshold": 0.5,
+  "test_rows": 1200,
+  "target_prevalence_test": 0.265,
+  "candidate_metrics": {
+    "GLM Logistic Regression": {
+      "accuracy": 0.8616666666666667,
+      "precision": 0.7835820895522388,
+      "recall": 0.660377358490566,
+      "f1": 0.7167235494880546,
+      "roc_auc": 0.8855017898144584,
+      "average_precision": 0.8006682074302347,
+      "brier_score": 0.1052881126589182,
+      "best_cv_roc_auc": 0.9031916990058528,
+      "best_params": {
+        "model__C": 0.1
+      },
+      "cv_generalization_gap": 0.005174167786259343
+    },
+    "GBM Gradient Boosting": {
+      "accuracy": 0.9058333333333334,
+      "precision": 0.9437229437229437,
+      "recall": 0.6855345911949685,
+      "f1": 0.7941712204007286,
+      "roc_auc": 0.9352582752178439,
+      "average_precision": 0.9006639376580793,
+      "brier_score": 0.08090392598062998,
+      "best_cv_roc_auc": 0.9394014107389501,
+      "best_params": {
+        "model__learning_rate": 0.08,
+        "model__max_depth": 2,
+        "model__min_samples_leaf": 20,
+        "model__n_estimators": 140
+      },
+      "cv_generalization_gap": 0.012527628710510275
+    }
+  },
+  "cross_validation_summary": {
+    "train_accuracy": {
+      "mean": 0.9135416666666666,
+      "std": 0.0013278696649981381
+    },
+    "validation_accuracy": {
+      "mean": 0.8941666666666667,
+      "std": 0.003343084694975236
+    },
+    "validation_roc_auc": {
+      "mean": 0.9390812161227722,
+      "std": 0.00940900190151382
+    },
+    "validation_f1": {
+      "mean": 0.7661439295783217,
+      "std": 0.011812592432265942
+    },
+    "validation_precision": {
+      "mean": 0.9220029502297603,
+      "std": 0.014281287449957979
+    },
+    "validation_recall": {
+      "mean": 0.6559055118110235,
+      "std": 0.02339126106694954
+    }
+  },
+  "quality_gate": "PASS",
+  "ingestion_latency_reduction_percent": 94.59,
+  "runtime": {
+    "python": "3.13.14",
+    "scikit_learn": "1.6.1",
+    "platform": "Linux-6.1.158+-x86_64-with-glibc2.41"
+  },
+  "decision_status": "decision_support_only",
+  "disclaimer": "Recommendations are experimental and must not be used as the sole basis for credit, eligibility, onboarding, or compliance decisions. Human review is required."
+}

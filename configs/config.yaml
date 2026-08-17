@@ -1,0 +1,33 @@
+project:
+  name: Predictive Modeling Pipeline & Risk Recommendation Framework
+  random_seed: 42
+
+data:
+  raw_csv: data/raw/synthetic_applications.csv
+  sqlite_db: data/risk_demo.db
+  sql_query: SELECT * FROM applications
+  target: high_risk
+  id_column: application_id
+  synthetic_rows: 6000
+
+modeling:
+  test_size: 0.20
+  cv_folds: 5
+  classification_threshold: 0.50
+  primary_metric: roc_auc
+
+nlp:
+  max_tfidf_features: 80
+  ngram_min: 1
+  ngram_max: 2
+
+risk_bands:
+  low: 0.35
+  medium: 0.60
+  high: 0.80
+
+outputs:
+  model: models/champion_model.joblib
+  figures: outputs/figures
+  reports: outputs/reports
+  processed_sample: data/processed/modeling_dataset_sample.csv

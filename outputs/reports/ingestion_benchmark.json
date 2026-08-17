@@ -1,0 +1,9 @@
+{
+  "sample_rows": 3000,
+  "baseline_seconds": 0.120752,
+  "optimized_seconds": 0.006536,
+  "latency_reduction_percent": 94.59,
+  "meets_30_percent_target": true,
+  "output_values_match": true,
+  "note": "Local timing varies by hardware; execute the pipeline to reproduce."
+}
